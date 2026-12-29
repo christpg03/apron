@@ -80,10 +80,13 @@ Pendiente. Los colores de `lib/core/theme/app_colors.dart` son provisionales (to
 
 ## Comandos
 
+Están en el `Makefile` (`make` muestra la lista):
+
 ```bash
-flutter analyze
-flutter test
-flutter run -d android --dart-define-from-file=env/env.json
+make check                  # flutter analyze + flutter test
+make run                    # ejecuta la app con env/env.json
+make db-new name=add_photos # crea una migración
+make db-push                # aplica las migraciones pendientes
 ```
 
 ## Git
