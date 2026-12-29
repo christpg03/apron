@@ -55,3 +55,7 @@ create policy "Editar mis recetas" on public.recipes
 create policy "Borrar mis recetas" on public.recipes
   for delete to authenticated
   using ((select auth.uid()) = user_id);
+
+-- Permiso para usar la tabla desde la API: Supabase ya no lo da por defecto a
+-- las tablas nuevas. Qué filas ve cada usuario lo deciden las políticas.
+grant select, insert, update, delete on public.recipes to authenticated;
