@@ -49,3 +49,7 @@ app.*.map.json
 
 # Claves de Supabase (se pasan con --dart-define-from-file). Plantilla: env/env.example.json
 /env/env.json
+
+# Estado local de la CLI de Supabase
+/supabase/.temp/
+/supabase/.branches/
